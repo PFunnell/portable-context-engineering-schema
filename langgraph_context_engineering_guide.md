@@ -17,7 +17,7 @@ This file is **framework-specific** (LangGraph), but **domain-agnostic**.
 
 ## Canonical anchors
 - **Conceptual authority**: UCM (Unified Concept Model)
-- **Behavioural discipline**: PCES (Portable Context Engineering Specification)
+- **Behavioural discipline**: PCES (Portable Context Engineering Schema)
 - **Runtime orchestration**: A0 Master Instruction Anchor
 - **File discovery**: A1 Corpus Index and Retrieval Guide
 - **Failure triage**: A2 Failure Modes → Controls → Treatments Map

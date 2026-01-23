@@ -111,7 +111,7 @@ Cache stable, high-frequency content to reduce cost.
 ## Canonical references and relationships
 
 - **Conceptual definitions**: Unified Concept Model (UCM)
-- **Behavioural discipline**: Portable Context Engineering Specification (PCES)
+- **Behavioural discipline**: Portable Context Engineering Schema (PCES)
 - **Runtime orchestration**: A0 – Master Instruction Anchor
 - **File discovery**: A1 – Corpus Index and Retrieval Guide
 - **Failure triage**: A2 – Failure Modes → Controls → Treatments Map

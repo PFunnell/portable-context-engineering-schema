@@ -14,7 +14,7 @@ This index is intended to be used with:
 - **A0 – Master Instruction Anchor** (runtime rules and selection algorithm)
 - **A2 – Failure Modes → Controls → Treatments Map** (triage entrypoint)
 - **UCM – Unified Concept Model** (conceptual authority)
-- **PCES – Portable Context Engineering Specification** (portable behavioural prefix)
+- **PCES – Portable Context Engineering Schema** (portable behavioural prefix)
 
 ---
 
@@ -116,8 +116,8 @@ max_retrieval_size: medium
 ### PCES
 ```yaml
 id: PCES
-file: 00_all-projects_portable-context-engineering-specification.md
-title: Portable Context Engineering Specification (PCES)
+file: 00_all-projects_portable-context-engineering-schema.md
+title: Portable Context Engineering Schema (PCES)
 role_type: portable_prefix
 relationship_to_ucm: derivation
 when_to_use:

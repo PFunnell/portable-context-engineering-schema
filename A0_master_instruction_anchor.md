@@ -15,7 +15,7 @@ This file is intended to be loaded **first** and **always** when the corpus is u
 
 ## Authoritative anchors
 - **Conceptual authority**: Unified Concept Model (UCM)
-- **Behavioural / output discipline**: Portable Context Engineering Specification (PCES)
+- **Behavioural / output discipline**: Portable Context Engineering Schema (PCES)
 - **Operational triage**: Failure Modes → Controls → Treatments Map (A2)
 - **File discovery and selection**: Corpus Index (A1)
 
