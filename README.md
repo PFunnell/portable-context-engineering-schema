@@ -14,14 +14,17 @@ Context engineering addresses this by providing:
 
 ## What's In This Repository?
 
-- **PCES** (Portable Context Engineering Specification) - A standalone behavioral contract attachable to any chat or RAG system
+**PCES** (Portable Context Engineering Schema) is the full corpus, comprising:
+
+- **Portable behavioural contract** (`00_`) - A single-file distillation attachable to any chat or RAG system
 - **UCM** (Unified Concept Model) - The authoritative conceptual foundation
 - **Modular knowledge corpus** - Failure modes, control strategies, patterns, architectures, and playbooks
+- **Meta/control layer** (A0-A2) - Runtime orchestration, indexing, and failure triage
 - **Implementation mappings** - Framework-specific guides (e.g., LangGraph)
 
 ## Two Usage Modes
 
-### Mode 1: PCES Standalone
+### Mode 1: Portable Single-File (`00_`)
 
 **For**: Chat interfaces, personal RAG, project-based AI assistants (ChatGPT, Claude Projects, Copilot notebooks, NotebookLM, etc.)
 
@@ -99,7 +102,7 @@ A2_failure_modes_controls_treatments_map.md   # Triage and treatment patterns
 
 # Conceptual Authority
 context_engineering_unified_concept_model.md  # UCM - authoritative foundation
-00_all-projects_portable-context-engineering-schema.md  # PCES - standalone behavioral contract
+00_all-projects_portable-context-engineering-schema.md  # Portable single-file behavioural contract
 
 # Modular Knowledge
 01_context_fundamentals.md                # What context is and why engineer it
@@ -151,3 +154,5 @@ This corpus synthesises insights from multiple sources including Anthropic, Lang
 ---
 
 This repository is a documentation corpus, not a software library. It contains structured knowledge for consumption by humans and LLMs to improve context engineering practices.
+
+[LICENSE](LICENSE)
