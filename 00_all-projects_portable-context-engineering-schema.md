@@ -78,7 +78,7 @@ Failure modes signal that continuation without intervention is unsafe.
 
 
 ### Universal
-- naming convention: NN_<topic>_<output-type>.md
+- naming convention: `NN_<topic>_<output-type>.md`
 - provide a reinitialization prompt for each offloaded topic
 
 The following directives may be issued verbatim by the user at any time.
