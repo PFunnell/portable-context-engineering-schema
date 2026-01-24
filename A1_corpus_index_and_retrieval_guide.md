@@ -134,20 +134,23 @@ max_retrieval_size: medium
 
 ## Human orientation
 
-### OVERVIEW
+### HANDBOOK
 ```yaml
-id: OVERVIEW
-file: context_engineering_corpus_overview.md
-title: Corpus Overview
+id: HANDBOOK
+file: context_engineering_handbook.md
+title: Context Engineering Handbook
 role_type: overview
-relationship_to_ucm: application
+relationship_to_ucm: derivation
 when_to_use:
-  - Human orientation: what the corpus contains and how to consume it.
-  - Onboarding readers or new contributors.
-keywords: [overview, navigation, corpus, how-to-use]
-depends_on: [A0, A1]
-canonical_refs: [A0, A1, UCM, PCES, A2]
-max_retrieval_size: small
+  - Reading the full discipline start-to-finish.
+  - Onboarding new practitioners.
+  - Sharing with colleagues or stakeholders.
+  - Teaching and training contexts.
+keywords: [handbook, guide, narrative, overview, onboarding, teaching]
+depends_on: [UCM]
+canonical_refs: [UCM, PCES]
+max_retrieval_size: large
+notes: Derived document; UCM is authoritative for conceptual disputes.
 ```
 
 ---
@@ -324,6 +327,23 @@ canonical_refs: [UCM:#11]
 max_retrieval_size: small
 ```
 
+### EXAMPLE_PROMPTS
+```yaml
+id: EXAMPLE_PROMPTS
+file: 12_example_prompts.md
+title: Example Prompts for Context Engineering
+role_type: module
+relationship_to_ucm: application
+when_to_use:
+  - Need concrete, tested prompt templates for summarisation, retrieval, tool use.
+  - Implementing planner-executor or evaluator-optimizer loops.
+  - Converting transcripts or compressing logs safely.
+keywords: [prompts, templates, summarisation, planner, executor, evaluator, tool-use]
+depends_on: [UCM, PCES]
+canonical_refs: [UCM:#8, PCES, PLAYBOOKS]
+max_retrieval_size: small
+```
+
 ---
 
 ## Implementation mapping
@@ -341,6 +361,23 @@ when_to_use:
 keywords: [langgraph, nodes, state, routing, selectors, checkpointers]
 depends_on: [UCM, PCES, A0, A1, A2]
 canonical_refs: [UCM:#7.2, UCM:#4, UCM:#10]
+max_retrieval_size: medium
+```
+
+### ALT_FRAMEWORKS
+```yaml
+id: ALT_FRAMEWORKS
+file: alternative_frameworks_guide.md
+title: Alternative Frameworks Guide
+role_type: mapping
+relationship_to_ucm: mapping
+when_to_use:
+  - Implementing context engineering in Autogen, CrewAI, Bedrock, Haystack, or HuggingFace.
+  - Comparing framework capabilities and tradeoffs.
+  - Choosing a framework for a new project.
+keywords: [autogen, crewai, bedrock, haystack, huggingface, frameworks, comparison]
+depends_on: [UCM, PCES, LANGGRAPH_GUIDE]
+canonical_refs: [UCM:#4, UCM:#7]
 max_retrieval_size: medium
 ```
 

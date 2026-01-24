@@ -116,9 +116,19 @@ context_engineering_unified_concept_model.md  # UCM - authoritative foundation
 09_patterns_and_anti_patterns.md          # Recurring solutions and failure attractors
 10_implementation_playbooks.md            # Concrete procedures
 11_real_world_systems.md                  # System profiles (Manus, Anthropic, Devin, etc.)
+12_example_prompts.md                     # Tested prompt templates
 
 # Implementation Mappings
 langgraph_context_engineering_guide.md    # LangGraph-specific translation
+alternative_frameworks_guide.md           # Autogen, CrewAI, Bedrock, Haystack, HuggingFace
+
+# Human-Readable Overview
+context_engineering_handbook.md           # Narrative guide for reading start-to-finish
+```
+
+To generate a PDF of the handbook:
+```bash
+pandoc context_engineering_handbook.md -o context_engineering_handbook.pdf --toc
 ```
 
 ## Deriving Custom Artefacts
@@ -141,9 +151,86 @@ When conflicts or ambiguities arise:
 3. **Failure handling** → A2 (Failure Modes → Controls → Treatments Map)
 4. **File selection** → A1 (Corpus Index)
 
+## Recommended Consumption Order
+
+### For engineers building agents
+1. `langgraph_context_engineering_guide.md` (or `alternative_frameworks_guide.md`) - architecture decisions
+2. Relevant modules from `01_` - `11_` - specific concepts as needed
+3. `10_implementation_playbooks.md` - concrete procedures
+4. `12_example_prompts.md` - prompt templates
+5. UCM - deep reference when questions arise
+
+### For conceptual understanding
+1. `context_engineering_handbook.md` - narrative overview (start here)
+2. UCM - authoritative conceptual foundation
+3. Modules `01_` - `12_` - topic deep-dives as needed
+
+### For troubleshooting degraded sessions
+1. A2 - failure triage
+2. `02_failure_modes_in_context_engineering.md` - understand the problem
+3. `10_implementation_playbooks.md` - recovery procedures
+
+## Bootstrapping a New Project
+
+1. **Choose your mode**: Portable single-file (`00_`) or full corpus integration
+2. **Read the mapping guide**: `langgraph_context_engineering_guide.md` or `alternative_frameworks_guide.md`
+3. **Select relevant modules**: Use A1 to identify 2-3 modules for your use case
+4. **Consult UCM** only when conceptual questions arise
+5. **Keep state, retrieval, and workflows aligned** with corpus principles
+
+## Maintenance Guidelines
+
+- Treat this corpus as read-only conceptual infrastructure
+- Do not mix domain-specific content into corpus files
+- Use a separate project space for applied systems
+- Future updates should be additive and version-controlled
+- If modifying: update UCM first, then derived modules, then A1 index
+
+## References and Further Reading
+
+### Core Sources
+
+**Anthropic**
+- [Effective Context Engineering for AI Agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) (2025)
+- [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) (2024)
+- [Writing effective tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents) (2025)
+
+**Simon Willison** - foundational practitioner analyses on agentic systems
+- [Designing agentic loops](https://simonwillison.net/2025/Sep/30/designing-agentic-loops/)
+- [Parallel coding agents](https://simonwillison.net/2025/Oct/5/parallel-coding-agents/)
+- [Async code research](https://simonwillison.net/2025/Nov/6/async-code-research/)
+- [Vibe engineering](https://simonwillison.net/2025/Oct/7/vibe-engineering/)
+
+**Lance Martin / LangChain** - context engineering conceptualisation
+- [Context Engineering Unified Concept Model](https://rlancemartin.github.io/2025/06/23/context_engineering/)
+- [The Bitter Lesson (for Agents)](https://rlancemartin.github.io/2025/07/30/bitter_lesson/)
+- [agents-from-scratch](https://github.com/langchain-ai/agents-from-scratch) (GitHub)
+
+### Framework Documentation
+
+- [Microsoft AutoGen](https://github.com/microsoft/autogen)
+- [Microsoft Semantic Kernel](https://github.com/microsoft/semantic-kernel)
+- [CrewAI](https://www.crewai.com/)
+- [Amazon Bedrock Agents](https://docs.aws.amazon.com/bedrock/latest/userguide/agents.html)
+- [Haystack Agents](https://docs.haystack.deepset.ai/docs/agent)
+- [HuggingFace Transformers Agents](https://huggingface.co/docs/transformers/agent)
+
+### Research Papers
+
+- Zhang et al. [Agentic Context Engineering](https://arxiv.org/abs/2510.04618) (arXiv:2510.04618, 2025)
+- Roth et al. [Factored Agents](https://arxiv.org/abs/2503.22931) (arXiv:2503.22931, 2025)
+- Kerboua et al. [FocusAgent](https://arxiv.org/abs/2510.03204) (arXiv:2510.03204, 2025)
+- Yang et al. [ContextAgent](https://arxiv.org/abs/2505.14668) (arXiv:2505.14668, 2025)
+
+### Commentary
+
+- Galileo AI: [Deep Dive into Context Engineering for Agents](https://galileo.ai/blog/context-engineering-for-agents)
+- InKeep: [Fighting Context Rot](https://inkeep.com/blog/fighting-context-rot)
+- Langfuse: [Comparing AI Agent Frameworks](https://langfuse.com/blog/2025-03-19-ai-agent-comparison)
+
 ## Attribution
 
-This corpus synthesises insights from multiple sources including Anthropic, LangChain, Manus, Cognition/Devin, Simon Willison, David Breunig, and others. It's designed as a living knowledge base that evolves with the field.
+This corpus synthesises insights from multiple sources including Anthropic, LangChain, Manus, Cognition/Devin, Simon Willison, Lance Martin, David Breunig, and others. It's designed as a living knowledge base that evolves with the field.
 
 ## Getting Started
 
