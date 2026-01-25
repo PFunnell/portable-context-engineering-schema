@@ -11,24 +11,24 @@ Formal definitions of the five main strategies used to control context growth.
 Move raw or heavy information out of the prompt.
 
 ## Offloadable content
-- documents  
-- research outputs  
-- long tool-call results  
-- intermediate reasoning  
-- world state  
-- environment metadata  
-- conversation notes  
-- code files  
+- documents
+- research outputs
+- long tool-call results
+- intermediate reasoning
+- world state
+- environment metadata
+- conversation notes
+- code files
 
 ## Benefits
-- zero token cost  
-- perfect fidelity  
-- supports long workflows  
-- stable external memory  
+- zero token cost
+- perfect fidelity
+- supports long workflows
+- stable external memory
 
 ## Risks
-- requires reliable retrieval  
-- offload structure influences usability  
+- requires reliable retrieval
+- offload structure influences usability
 
 ---
 
@@ -38,16 +38,16 @@ Move raw or heavy information out of the prompt.
 Minimise in-prompt content via compression.
 
 ## Good summaries
-- bullet-based  
-- recall-optimised  
-- referential to raw sources  
-- schema-consistent  
+- bullet-based
+- recall-optimised
+- referential to raw sources
+- schema-consistent
 
 ## Bad summaries
-- lossy  
-- vague  
-- untraceable  
-- removing important constraints  
+- lossy
+- vague
+- untraceable
+- removing important constraints
 
 ## Notes
 Reduction is unsafe unless raw offloaded data exists.
@@ -60,15 +60,15 @@ Reduction is unsafe unless raw offloaded data exists.
 Pull only the needed information *just in time*.
 
 ## Paradigms
-### Indexed RAG  
-- embeddings  
-- vector stores  
-- hybrid search  
-- re-ranking  
+### Indexed RAG
+- embeddings
+- vector stores
+- hybrid search
+- re-ranking
 
-### Agentic Retrieval (LM.ext)  
-- metadata file guiding file access  
-- no index required  
+### Agentic Retrieval (LM.ext)
+- metadata file guiding file access
+- no index required
 - highly effective for code agents
 
 ---
@@ -79,14 +79,14 @@ Pull only the needed information *just in time*.
 Partition context across agents or states.
 
 ## Good uses
-- parallel research  
-- specialised reading tasks  
-- local evaluators  
+- parallel research
+- specialised reading tasks
+- local evaluators
 
 ## Bad uses
-- writing  
-- planning  
-- multi-agent decision making  
+- writing
+- planning
+- multi-agent decision making
 
 **Rule:** One writer, many readers.
 
@@ -98,23 +98,23 @@ Partition context across agents or states.
 Cache stable, high-frequency content to reduce cost.
 
 ## Cacheable
-- system prompts  
-- tool definitions  
-- stable schemas  
+- system prompts
+- tool definitions
+- stable schemas
 
 ## Not cacheable
-- evolving plans  
-- session summaries  
+- evolving plans
+- session summaries
 - dynamic execution traces
 ---
 
 ## Canonical references and relationships
 
-- **Conceptual definitions**: Unified Concept Model (UCM)
-- **Behavioural discipline**: Portable Context Engineering Schema (PCES)
-- **Runtime orchestration**: A0 – Master Instruction Anchor
-- **File discovery**: A1 – Corpus Index and Retrieval Guide
-- **Failure triage**: A2 – Failure Modes → Controls → Treatments Map
+- **Conceptual definitions**: context_engineering_unified_concept_model.md (UCM)
+- **Behavioural discipline summary**: 00_all-projects_portable-context-engineering-schema.md
+- **Runtime orchestration**: A0_master_instruction_anchor.md
+- **File discovery**: A1_corpus_index_and_retrieval_guide.md
+- **Failure triage**: A2_failure_modes_controls_treatments_map.md
 
 **Relationship to UCM**: Derivation / Application (non-authoritative)
 **Update rule**: If conceptual definitions or invariants change, update UCM first, then revalidate this file.

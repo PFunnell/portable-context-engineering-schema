@@ -1,4 +1,4 @@
-# Portable Context Engineering Schema (PCES)
+# Portable Context Engineering Schema (PCES) - single file portable tool
 
 ---
 
@@ -10,7 +10,7 @@ It is designed to be:
 - domain-agnostic and task-agnostic
 - effective without requiring any other files, schemas, or tooling
 
-PCES governs **context management behaviour**. It does not prescribe user intent, content, or workflow.
+PCES governs **context management behaviour**. It does not prescribe user intent, content, or workflow. This is a single file expression of the PCES that provides user and LLM a mutual vocabulary and tooling they can use together to understand and manage context.
 
 ---
 
@@ -153,3 +153,4 @@ Pause or halt execution when:
 
 PCES exposes explicit levers for context control.
 User-issued PCES directives take precedence over all other behaviours.
+The model, system or LLM may impute failure modes and suggest appropriate remedial action thereby exposing control surfaces that are otherwise hidden from the user.

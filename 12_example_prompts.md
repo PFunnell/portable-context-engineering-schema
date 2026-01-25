@@ -16,9 +16,9 @@ These are templates to adapt, not copy-paste solutions.
 ---
 
 ## Canonical anchors
-- **Conceptual authority**: UCM (Unified Concept Model)
-- **Behavioural discipline**: PCES (Portable Context Engineering Schema)
-- **Runtime orchestration**: A0 Master Instruction Anchor
+- **Conceptual authority**: context_engineering_unified_concept_model.md (UCM)
+- **Behavioural discipline**: 00_all-projects_portable-context-engineering-schema.md
+- **Runtime orchestration**: A0_master_instruction_anchor.md
 - **Procedural context**: 10_implementation_playbooks.md
 
 ---

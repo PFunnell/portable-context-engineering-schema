@@ -32,21 +32,21 @@ Store state externally, not in chat history.
 
 # 2. Anti-Patterns
 
-- stuffing all history into context  
-- stuffing all tools into the prompt  
-- relying only on summarisation  
-- allowing subagents to write  
-- long concatenated retrieval dumps  
+- stuffing all history into context
+- stuffing all tools into the prompt
+- relying only on summarisation
+- allowing subagents to write
+- long concatenated retrieval dumps
 - non-deterministic tool definitions
 ---
 
 ## Canonical references and relationships
 
-- **Conceptual definitions**: Unified Concept Model (UCM)
-- **Behavioural discipline**: Portable Context Engineering Schema (PCES)
-- **Runtime orchestration**: A0 – Master Instruction Anchor
-- **File discovery**: A1 – Corpus Index and Retrieval Guide
-- **Failure triage**: A2 – Failure Modes → Controls → Treatments Map
+- **Conceptual definitions**: context_engineering_unified_concept_model.md (UCM)
+- **Behavioural discipline summary**: 00_all-projects_portable-context-engineering-schema.md
+- **Runtime orchestration**: A0_master_instruction_anchor.md
+- **File discovery**: A1_corpus_index_and_retrieval_guide.md
+- **Failure triage**: A2_failure_modes_controls_treatments_map.md
 
 **Relationship to UCM**: Derivation / Application (non-authoritative)
 **Update rule**: If conceptual definitions or invariants change, update UCM first, then revalidate this file.
