@@ -1,5 +1,5 @@
 # Unified Concept Model (UCM)
-### Synthesis across slides, transcript, Anthropic, Manus, Cognition, Willison, LangChain, DBreunig, and related sources  
+### Synthesis across slides, transcript, Anthropic, Manus, Cognition, Willison, LangChain, DBreunig, and related sources
 ### Purpose: Serve as the internal, complete conceptual foundation for creating (B) modular knowledge files, (C) the LangGraph theory-practice mapping, and (A) the canonical reference.
 
 ---
@@ -8,19 +8,19 @@
 
 This UCM organises concepts into the following top-level categories:
 
-1. **Context Fundamentals** – what context is and why it matters  
-2. **Failure Modes** – how contexts break agents  
-3. **Core Strategies** – Offload, Reduce, Retrieve, Isolate, Cache  
-4. **Architectural Principles** – design foundations for agentic systems  
-5. **Tooling & Action Spaces** – designing tools and APIs for agents  
-6. **Retrieval & Memory** – how agents access information  
-7. **Multi-Agent vs Single-Agent** – task decomposition and boundaries  
-8. **Workflows & Orchestration** – graphs, loops, evaluators, and control structures  
-9. **Context Engineering Patterns** – recurring solutions  
-10. **Anti-Patterns** – what not to do  
-11. **Implementation Details** – practical codification  
-12. **Examples: Real-World Systems**  
-13. **Future-Proofing / Bitter Lesson** – removing structure as models improve  
+1. **Context Fundamentals** – what context is and why it matters
+2. **Failure Modes** – how contexts break agents
+3. **Core Strategies** – Offload, Reduce, Retrieve, Isolate, Cache
+4. **Architectural Principles** – design foundations for agentic systems
+5. **Tooling & Action Spaces** – designing tools and APIs for agents
+6. **Retrieval & Memory** – how agents access information
+7. **Multi-Agent vs Single-Agent** – task decomposition and boundaries
+8. **Workflows & Orchestration** – graphs, loops, evaluators, and control structures
+9. **Context Engineering Patterns** – recurring solutions
+10. **Anti-Patterns** – what not to do
+11. **Implementation Details** – practical codification
+12. **Examples: Real-World Systems**
+13. **Future-Proofing / Bitter Lesson** – removing structure as models improve
 
 ---
 
@@ -61,8 +61,8 @@ Long contexts do NOT correlate with better outcomes:
 - conflicting inputs cause instability
 - tool confusion increases
 
-Key principle:  
-**Long context ≠ good context.  
+Key principle:
+**Long context ≠ good context.
 Good context = precise, relevant, minimal, structured.**
 
 ## 1.3 Sources of context accumulation
@@ -145,7 +145,7 @@ The accumulation of irrelevant detritus:
 (From Lance Martin + manual synthesis)
 
 ## 3.1 Offload
-**Principle:** Move heavy or persistent information OUT of the prompt.  
+**Principle:** Move heavy or persistent information OUT of the prompt.
 Examples of offloaded content:
 - source documents
 - transcripts
@@ -211,7 +211,7 @@ Two paradigms:
 - avoids heavy indexing
 
 Key insight:
-**Retrieval ≠ vector search.  
+**Retrieval ≠ vector search.
 Retrieval = getting the right content at the right time.**
 
 ## 3.4 Isolate
@@ -489,7 +489,7 @@ Use:
 - Offload summaries + raw
 - Retrieval + reduce + isolate
 
-## 11.5 DBreunig patterns  
+## 11.5 DBreunig patterns
 - context poisoning
 - context confusion
 - context distraction

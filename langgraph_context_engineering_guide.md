@@ -1,7 +1,4 @@
-# LangGraph Context Engineering Guide (Tightened)
-
-revision_date: 2026-01-23
-change: tightened for portability; removed domain-specific exemplars; enriched with routing/selection contract aligned to A0/A1/A2 and UCM.
+# LangGraph Context Engineering Guide
 
 ## Purpose
 Map the Context Engineering corpus (UCM + PCES + modules) into concrete LangGraph design choices:
